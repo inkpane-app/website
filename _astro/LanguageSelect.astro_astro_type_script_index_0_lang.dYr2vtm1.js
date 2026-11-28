@@ -1,0 +1,1 @@
+import"./menus.G2TSdyfM.js";for(let e of document.querySelectorAll(`[data-lang-menu] a[data-locale]`))e.addEventListener(`click`,()=>{try{localStorage.setItem(`lang`,e.dataset.locale??``)}catch{}});
